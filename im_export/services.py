@@ -1015,7 +1015,7 @@ class BankImportService:
                 code_receipt=code_receipt,
                 label=label,
                 reconciliation_status=reconciliation_status,
-                amount_received=family_amount,
+                amount_received=amount_received,
                 fees=fees,
                 date_payment=payment_date,
                 payment_origin=payment_origin,
@@ -1030,7 +1030,7 @@ class BankImportService:
                 subject_id=str(invoice.uuid),
                 status=DetailPaymentInvoice.DetailPaymentStatus.ACCEPTED,
                 fees=fees,
-                amount=family_amount,
+                amount=amount_received,
                 reconcilation_id=f"recon_{uuid4()}",
                 reconcilation_date=payment_date,
             )
